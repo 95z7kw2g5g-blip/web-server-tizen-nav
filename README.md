@@ -1,6 +1,6 @@
-# Pi TV Nav
+# Web Server Tizen TV Navigation
 
-Open your Raspberry Pi web server on a Samsung TV and navigate **any page
+Open your web server on a Samsung TV and navigate **any page
 on it** with the remote: arrows jump to the nearest tile/button/link/input,
 OK clicks it. No mouse cursor needed (there is a cursor mode anyway).
 
@@ -10,7 +10,7 @@ Two ways to install. Pick one.
 
 ## Option A (recommended): TizenBrew module
 
-TizenBrew injects `inject.js` into your Pi site, so **nothing on the Pi
+TizenBrew injects `inject.js` into your web server's site, so **nothing on the server
 changes** and navigation works on the menu and every sub-app page.
 
 1. Edit **one line** in `tizenbrew-mod/package.json`:
