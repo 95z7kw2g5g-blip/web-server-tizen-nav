@@ -1,10 +1,10 @@
 {
   "name": "pi-tv-nav",
   "version": "1.0.0",
-  "description": "Opens your Raspberry Pi web server on a Samsung TV and adds spatial remote-control navigation to every page on it.",
+  "description": "Opens your web server on a Samsung TV and adds spatial remote-control navigation to every page on it.",
   "packageType": "mods",
   "appName": "Pi Dashboard",
-  "websiteURL": "http://192.168.1.100/",
+  "websiteURL": "http://192.168.1.105/",
   "main": "inject.js",
   "evaluateScriptOnDocumentStart": false,
   "keys": [
